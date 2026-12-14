@@ -1,0 +1,39 @@
+{
+  "comenzi": [
+    {
+      "Cod": "CMD-101",
+      "Client": "Andrei Popa",
+      "DataComanda": "10/01/2025",
+      "Valoare": "245.5",
+      "Status": "IN_PROCESARE"
+    },
+    {
+      "Cod": "CMD-102",
+      "Client": "Elena Marinescu",
+      "DataComanda": "12/01/2025",
+      "Valoare": "89.0",
+      "Status": "LIVRATA"
+    },
+    {
+      "Cod": "CMD-103",
+      "Client": "Mihai Dumitrescu",
+      "DataComanda": "15/01/2025",
+      "Valoare": "510.0",
+      "Status": "IN_PROCESARE"
+    },
+    {
+      "Cod": "CMD-104",
+      "Client": "Ioana Stan",
+      "DataComanda": "18/01/2025",
+      "Valoare": "135.9",
+      "Status": "ANULATA"
+    },
+    {
+      "Cod": "CMD-105",
+      "Client": "Radu Ionescu",
+      "DataComanda": "20/01/2025",
+      "Valoare": "320.0",
+      "Status": "LIVRATA"
+    }
+  ]
+}
