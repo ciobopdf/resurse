@@ -1,0 +1,7 @@
+[
+  {"id": 1, "titlu": "Ion", "autor": "Liviu Rebreanu", "pret": 35.5, "an": 1920},
+  {"id": 2, "titlu": "Enigma Otiliei", "autor": "George Calinescu", "pret": 42.0, "an": 1938},
+  {"id": 3, "titlu": "Morometii", "autor": "Marin Preda", "pret": 29.9, "an": 1955},
+  {"id": 4, "titlu": "Maitreyi", "autor": "Mircea Eliade", "pret": 48.0, "an": 1933},
+  {"id": 5, "titlu": "Baltagul", "autor": "Mihail Sadoveanu", "pret": 25.0, "an": 1930}
+]
